@@ -1,5 +1,3 @@
-# Elevators
-
 ## How to place an elevator
 
 1. Craft 2 Elevator Assemblers  
