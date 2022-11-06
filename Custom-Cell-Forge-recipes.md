@@ -1,5 +1,3 @@
-# Cell Forge Recipe Format
-
 You can create your own recipes to be crafted in the Cell Forge by creating a custom datapack. The recipes are stored in `.json` files in the `data/<id>/recipes/` directory.
 
 ## Parameters
