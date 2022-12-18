@@ -1,0 +1,19 @@
+# Resetting Mine Cells' Dimensions
+
+After updating Mine Cells, it is advised you reset the mod's dimensions, so they can generate all the new features. Before doing so, make sure there are no players in the dimensions you want to reset, as they will probably suffocate. 
+
+(There is a temporary solution for this in the works)
+
+## If you are playing on a singleplayer world:
+
+1. Select the world you want to play on
+2. Click `Edit`
+3. Click `Open World Folder`
+4. Open the `dimensions` folder, then delete the `minecells` folder
+    1. If you don't want to reset every dimension, you can delete only the selected directories under `minecells`
+
+## If you're the administrator of a server:
+
+1. Navigate to your server's root folder
+2. Open the `world` directory
+3. Delete the directories, like in 4. above
