@@ -17,4 +17,4 @@ This will make sure that players get teleported to their spawn point if they wer
 
 1. Navigate to your server's root folder
 2. Open the `world` directory
-3. Delete the directories, like in 4. above
+3. Delete the directories, like in step 4. above
