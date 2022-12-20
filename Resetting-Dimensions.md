@@ -2,7 +2,8 @@
 
 After updating Mine Cells, it is advised you reset the mod's dimensions, so they can generate all the new features. Before doing so, make sure there are no players in the dimensions you want to reset, as they will probably suffocate. 
 
-(There is a temporary solution for this in the works)
+If you can't get all players to exit the dimensions, set the `minecells.suffocationFix` game rule to true.
+This will make sure that players get teleported to their spawn point if they were going to suffocate in a wall.
 
 ## If you are playing on a singleplayer world:
 
