@@ -1,6 +1,4 @@
-# Welcome to the **Mine Cells wiki**!
-
-## Important!
+## Important
 [Updating Mine Cells](https://github.com/mim1q/MineCells/wiki/Updating-Mine-Cells)
 
 ## New game mechanics
