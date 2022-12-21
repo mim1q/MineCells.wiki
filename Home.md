@@ -1,3 +1,5 @@
+# Welcome to the **Mine Cells Wiki!**
+
 ## Important
 [Updating Mine Cells](https://github.com/mim1q/MineCells/wiki/Updating-Mine-Cells)
 
