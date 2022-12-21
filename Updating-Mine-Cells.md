@@ -1,3 +1,5 @@
+**If you are sure that there were no changes done to the world generation in a given update, you can skip this guide** :grin:
+
 # Resetting Mine Cells' Dimensions
 
 After updating Mine Cells, it is advised you reset the mod's dimensions, so they can generate all the new features. Before doing so, make sure there are no players in the dimensions you want to reset, as they will probably suffocate. 
