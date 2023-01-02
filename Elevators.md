@@ -10,4 +10,5 @@
 1. To destroy the Elevator, use an Axe or destroy the Chains next to it.
 
 ## Video demonstration
-[![Mine Cells - Elevator](https://img.youtube.com/vi/F0ehLNxjeac/hqdefault.jpg)](https://www.youtube.com/watch?v=F0ehLNxjeac)
+[https://www.youtube.com/watch?v=QW_D-kVoD4E](https://www.youtube.com/watch?v=QW_D-kVoD4E)  
+[![Mine Cells - Elevator](https://img.youtube.com/vi/QW_D-kVoD4E/hqdefault.jpg)](https://www.youtube.com/watch?v=QW_D-kVoD4E)
