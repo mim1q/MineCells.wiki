@@ -16,7 +16,7 @@ This will make sure that players get teleported to their spawn point if they wer
     1. If you don't want to reset every dimension, you can delete only the selected directories under `minecells`
     2. If a dimension folder doesn't exist, you don't need to do anything with it - it hasn't been generated yet and thus doesn't need resetting
 
-## If you're the administrator of a server:
+## If you're an administrator of a server:
 
 1. Navigate to your server's root folder
 2. Open the `world` directory
